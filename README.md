@@ -1,0 +1,6 @@
+# Main Title (h1)
+## Section Title (h2)
+### Subsection (h3)
+#### Details (h4)
+##### Minor point (h5)
+###### Smallest heading (h6)
